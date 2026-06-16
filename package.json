@@ -48,9 +48,9 @@
     "discovery:build": "bash scripts/build-discovery.sh"
   },
   "dependencies": {
-    "@ai-sdk/anthropic": "^3.0.81",
-    "@ai-sdk/openai": "^3.0.67",
-    "ai": "^6.0.196",
+    "@ai-sdk/anthropic": "^3.0.84",
+    "@ai-sdk/openai": "^3.0.71",
+    "ai": "^6.0.206",
     "linkedom": "^0.18.0",
     "zod": "^4.4.3"
   },
