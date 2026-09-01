@@ -48,11 +48,11 @@
     "discovery:build": "bash scripts/build-discovery.sh"
   },
   "dependencies": {
-    "@ai-sdk/anthropic": "^3.0.81",
-    "@ai-sdk/openai": "^3.0.67",
-    "ai": "^6.0.196",
-    "linkedom": "^0.18.0",
-    "zod": "^4.4.3"
+    "@ai-sdk/anthropic": "^4.0.45",
+    "@ai-sdk/openai": "^4.0.51",
+    "ai": "^7.0.84",
+    "linkedom": "^0.18.13",
+    "zod": "^4.5.2"
   },
   "devDependencies": {
     "@eslint/js": "^9.0.0",
